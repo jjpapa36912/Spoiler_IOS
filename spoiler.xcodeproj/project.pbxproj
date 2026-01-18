@@ -1,0 +1,469 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0A8F2D2D2F16675700FF48CB /* KakaoSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 0A8F2D2C2F16675700FF48CB /* KakaoSDK */; };
+		0A8F2D2F2F16675700FF48CB /* KakaoSDKAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 0A8F2D2E2F16675700FF48CB /* KakaoSDKAuth */; };
+		0A8F2D312F16675700FF48CB /* KakaoSDKCert in Frameworks */ = {isa = PBXBuildFile; productRef = 0A8F2D302F16675700FF48CB /* KakaoSDKCert */; };
+		0A8F2D332F16675700FF48CB /* KakaoSDKCertCore in Frameworks */ = {isa = PBXBuildFile; productRef = 0A8F2D322F16675700FF48CB /* KakaoSDKCertCore */; };
+		0A8F2D352F16675700FF48CB /* KakaoSDKCommon in Frameworks */ = {isa = PBXBuildFile; productRef = 0A8F2D342F16675700FF48CB /* KakaoSDKCommon */; };
+		0A8F2D382F16677000FF48CB /* NaverThirdPartyLogin in Frameworks */ = {isa = PBXBuildFile; productRef = 0A8F2D372F16677000FF48CB /* NaverThirdPartyLogin */; };
+		0A8F2D3B2F16678500FF48CB /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 0A8F2D3A2F16678500FF48CB /* GoogleSignIn */; };
+		0A8F2D3D2F16678500FF48CB /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 0A8F2D3C2F16678500FF48CB /* GoogleSignInSwift */; };
+		0A8F2D402F16679800FF48CB /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 0A8F2D3F2F16679800FF48CB /* Alamofire */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0A8F2D1D2F16667600FF48CB /* spoiler.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = spoiler.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		0A8F2D452F16870700FF48CB /* Exceptions for "spoiler" folder in "spoiler" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 0A8F2D1C2F16667600FF48CB /* spoiler */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		0A8F2D1F2F16667600FF48CB /* spoiler */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				0A8F2D452F16870700FF48CB /* Exceptions for "spoiler" folder in "spoiler" target */,
+			);
+			path = spoiler;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0A8F2D1A2F16667600FF48CB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A8F2D402F16679800FF48CB /* Alamofire in Frameworks */,
+				0A8F2D332F16675700FF48CB /* KakaoSDKCertCore in Frameworks */,
+				0A8F2D312F16675700FF48CB /* KakaoSDKCert in Frameworks */,
+				0A8F2D2D2F16675700FF48CB /* KakaoSDK in Frameworks */,
+				0A8F2D3D2F16678500FF48CB /* GoogleSignInSwift in Frameworks */,
+				0A8F2D352F16675700FF48CB /* KakaoSDKCommon in Frameworks */,
+				0A8F2D382F16677000FF48CB /* NaverThirdPartyLogin in Frameworks */,
+				0A8F2D2F2F16675700FF48CB /* KakaoSDKAuth in Frameworks */,
+				0A8F2D3B2F16678500FF48CB /* GoogleSignIn in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0A8F2D142F16667600FF48CB = {
+			isa = PBXGroup;
+			children = (
+				0A8F2D1F2F16667600FF48CB /* spoiler */,
+				0A8F2D1E2F16667600FF48CB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0A8F2D1E2F16667600FF48CB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0A8F2D1D2F16667600FF48CB /* spoiler.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0A8F2D1C2F16667600FF48CB /* spoiler */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A8F2D282F16667800FF48CB /* Build configuration list for PBXNativeTarget "spoiler" */;
+			buildPhases = (
+				0A8F2D192F16667600FF48CB /* Sources */,
+				0A8F2D1A2F16667600FF48CB /* Frameworks */,
+				0A8F2D1B2F16667600FF48CB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				0A8F2D1F2F16667600FF48CB /* spoiler */,
+			);
+			name = spoiler;
+			packageProductDependencies = (
+				0A8F2D2C2F16675700FF48CB /* KakaoSDK */,
+				0A8F2D2E2F16675700FF48CB /* KakaoSDKAuth */,
+				0A8F2D302F16675700FF48CB /* KakaoSDKCert */,
+				0A8F2D322F16675700FF48CB /* KakaoSDKCertCore */,
+				0A8F2D342F16675700FF48CB /* KakaoSDKCommon */,
+				0A8F2D372F16677000FF48CB /* NaverThirdPartyLogin */,
+				0A8F2D3A2F16678500FF48CB /* GoogleSignIn */,
+				0A8F2D3C2F16678500FF48CB /* GoogleSignInSwift */,
+				0A8F2D3F2F16679800FF48CB /* Alamofire */,
+			);
+			productName = spoiler;
+			productReference = 0A8F2D1D2F16667600FF48CB /* spoiler.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0A8F2D152F16667600FF48CB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					0A8F2D1C2F16667600FF48CB = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = 0A8F2D182F16667600FF48CB /* Build configuration list for PBXProject "spoiler" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0A8F2D142F16667600FF48CB;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0A8F2D2B2F16675700FF48CB /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */,
+				0A8F2D362F16677000FF48CB /* XCRemoteSwiftPackageReference "naveridlogin-sdk-ios" */,
+				0A8F2D392F16678500FF48CB /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				0A8F2D3E2F16679800FF48CB /* XCRemoteSwiftPackageReference "Alamofire" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0A8F2D1E2F16667600FF48CB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0A8F2D1C2F16667600FF48CB /* spoiler */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0A8F2D1B2F16667600FF48CB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0A8F2D192F16667600FF48CB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0A8F2D262F16667800FF48CB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 9KDUS59PR5;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		0A8F2D272F16667800FF48CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 9KDUS59PR5;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0A8F2D292F16667800FF48CB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = spoiler/spoiler.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 7;
+				DEVELOPMENT_TEAM = 9KDUS59PR5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = spoiler/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "스포일러";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.8;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jjpapa.spoiler;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0A8F2D2A2F16667800FF48CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = spoiler/spoiler.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 7;
+				DEVELOPMENT_TEAM = 9KDUS59PR5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = spoiler/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "스포일러";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.8;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jjpapa.spoiler;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0A8F2D182F16667600FF48CB /* Build configuration list for PBXProject "spoiler" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0A8F2D262F16667800FF48CB /* Debug */,
+				0A8F2D272F16667800FF48CB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0A8F2D282F16667800FF48CB /* Build configuration list for PBXNativeTarget "spoiler" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0A8F2D292F16667800FF48CB /* Debug */,
+				0A8F2D2A2F16667800FF48CB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0A8F2D2B2F16675700FF48CB /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/kakao/kakao-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.27.1;
+			};
+		};
+		0A8F2D362F16677000FF48CB /* XCRemoteSwiftPackageReference "naveridlogin-sdk-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/naver/naveridlogin-sdk-ios";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+		0A8F2D392F16678500FF48CB /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.1.0;
+			};
+		};
+		0A8F2D3E2F16679800FF48CB /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.11.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0A8F2D2C2F16675700FF48CB /* KakaoSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0A8F2D2B2F16675700FF48CB /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */;
+			productName = KakaoSDK;
+		};
+		0A8F2D2E2F16675700FF48CB /* KakaoSDKAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0A8F2D2B2F16675700FF48CB /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */;
+			productName = KakaoSDKAuth;
+		};
+		0A8F2D302F16675700FF48CB /* KakaoSDKCert */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0A8F2D2B2F16675700FF48CB /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */;
+			productName = KakaoSDKCert;
+		};
+		0A8F2D322F16675700FF48CB /* KakaoSDKCertCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0A8F2D2B2F16675700FF48CB /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */;
+			productName = KakaoSDKCertCore;
+		};
+		0A8F2D342F16675700FF48CB /* KakaoSDKCommon */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0A8F2D2B2F16675700FF48CB /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */;
+			productName = KakaoSDKCommon;
+		};
+		0A8F2D372F16677000FF48CB /* NaverThirdPartyLogin */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0A8F2D362F16677000FF48CB /* XCRemoteSwiftPackageReference "naveridlogin-sdk-ios" */;
+			productName = NaverThirdPartyLogin;
+		};
+		0A8F2D3A2F16678500FF48CB /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0A8F2D392F16678500FF48CB /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		0A8F2D3C2F16678500FF48CB /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0A8F2D392F16678500FF48CB /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		0A8F2D3F2F16679800FF48CB /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0A8F2D3E2F16679800FF48CB /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 0A8F2D152F16667600FF48CB /* Project object */;
+}

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleTypeRole</key>
+            <string>Editor</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>kakao67cce0adbd8a7990ab1f0e9392bef891</string>
+            </array>
+        </dict>
+        <dict>
+            <key>CFBundleTypeRole</key>
+            <string>Editor</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>naverloHCwroBGxHcKCmHERN2</string>
+            </array>
+        </dict>
+        <dict>
+            <key>CFBundleTypeRole</key>
+            <string>Editor</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>com.googleusercontent.apps.278611488931-vd0iobkkdl9q4pddsb85mss1r2q348nf</string>
+            </array>
+        </dict>
+    </array>
+    <key>GIDClientID</key>
+    <string>278611488931-vd0iobkkdl9q4pddsb85mss1r2q348nf.apps.googleusercontent.com</string>
+    <key>LSApplicationQueriesSchemes</key>
+    <array>
+        <string>kakaokompassauth</string>
+        <string>kakaolink</string>
+        <string>kakaotalk</string>
+        <string>naversearchapp</string>
+        <string>naversearchthirdlogin</string>
+        <string>naveridlogin</string>
+    </array>
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+    </dict>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>근처에 있는 헬퍼를 찾거나 심부름 배달 위치를 확인하기 위해 현재 위치 권한이 필요합니다.</string>
+</dict>
+</plist>
